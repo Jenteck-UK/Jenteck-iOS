@@ -16,7 +16,7 @@ import sys
 import time
 import urllib.request
 import zlib
-
+print("starting fetch")
 ATTEMPTS = 20
 
 URL = ('https://updates.cdn-apple.com/2023SpringFCS/fullrestores/032-85130/6AB0D10A-8AF9-4F6C-8CF5-A1B315CABE88/'
